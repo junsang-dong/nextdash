@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+dashboard/node_modules/
+
+# Environment variables (NEVER commit these)
+.env.local
+.env.*.local
+
+# Database (local development data)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Logs
+logs/
+*.log
+
+# Build output
+dist/
+build/
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Vercel
+.vercel/
+
+# Editor
+.vscode/settings.json
+.idea/

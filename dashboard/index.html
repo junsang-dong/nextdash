@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NXPAI Dashboard - AI 자동화 블로그 플랫폼</title>
+    <!-- Pretendard Variable Font -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+    <!-- Tailwind CDN Config (must be before the tailwind script) -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: [
+                'Pretendard Variable', 'Pretendard',
+                '-apple-system', 'BlinkMacSystemFont', 'system-ui',
+                'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic',
+                'Helvetica Neue', 'sans-serif'
+              ]
+            },
+            colors: {
+              cream:    { DEFAULT: '#F5F2EE', 50: '#FDFCFB', 100: '#F0EDE8', 200: '#E8E4DE', 300: '#D8D3CC' },
+              warm:     { black: '#1A1816', dark: '#252220', mid: '#5C5650', gray: '#8E8882', light: '#B0A89E', muted: '#D0C9C2' },
+              sidebar:  { DEFAULT: '#252220', hover: '#302D2B', active: '#3A3633', border: '#352F2C' },
+              copper:   { DEFAULT: '#C96442', hover: '#B55A39', light: '#FBF3F0', border: '#E8CCBF', muted: '#E8A088' },
+              forest:   { DEFAULT: '#3B7A57', light: '#EFF7F2', border: '#C0DDD0' },
+              amber:    { DEFAULT: '#B07030', light: '#FBF5EC', border: '#E8D5B0' },
+              rose:     { DEFAULT: '#A03838', light: '#FBF0F0', border: '#E8C8C8' },
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

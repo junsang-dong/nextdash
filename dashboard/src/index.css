@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont,
+    system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic',
+    'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #F5F2EE;
+  color: #1A1816;
+  letter-spacing: -0.01em;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D0C9C2;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B0A89E;
+}
+
+/* Sidebar scrollbar (dark) */
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: #404040;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Focus rings */
+*:focus-visible {
+  outline: 2px solid #C96442;
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background: #E8CCBF;
+  color: #1A1816;
+}
+
+/* Typography utilities */
+@layer utilities {
+  .text-warm-black { color: #1A1816; }
+  .text-warm-gray  { color: #8E8882; }
+  .text-warm-muted { color: #B0A89E; }
+  .bg-cream        { background-color: #F5F2EE; }
+  .bg-cream-50     { background-color: #FDFCFB; }
+  .bg-cream-100    { background-color: #F0EDE8; }
+
+  .card {
+    background-color: #FFFFFF;
+    border: 1px solid #E8E4DE;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(26, 24, 22, 0.04), 0 1px 2px rgba(26, 24, 22, 0.03);
+  }
+
+  .card-hover {
+    transition: box-shadow 150ms ease, border-color 150ms ease;
+  }
+  .card-hover:hover {
+    border-color: #D8D3CC;
+    box-shadow: 0 4px 12px rgba(26, 24, 22, 0.07), 0 1px 3px rgba(26, 24, 22, 0.05);
+  }
+
+  .btn-primary {
+    background-color: #C96442;
+    color: #FFFFFF;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background-color 150ms ease;
+  }
+  .btn-primary:hover { background-color: #B55A39; }
+  .btn-primary:disabled { background-color: #E8A088; cursor: not-allowed; }
+
+  .btn-secondary {
+    background-color: #FFFFFF;
+    color: #1A1816;
+    border: 1px solid #E8E4DE;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background-color 150ms ease, border-color 150ms ease;
+  }
+  .btn-secondary:hover { background-color: #F0EDE8; border-color: #D8D3CC; }
+
+  .btn-dark {
+    background-color: #1A1816;
+    color: #FFFFFF;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background-color 150ms ease;
+  }
+  .btn-dark:hover { background-color: #302D2B; }
+  .btn-dark:disabled { background-color: #8E8882; cursor: not-allowed; }
+
+  .input-field {
+    background-color: #FFFFFF;
+    border: 1px solid #D8D3CC;
+    border-radius: 8px;
+    color: #1A1816;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+  .input-field::placeholder { color: #B0A89E; }
+  .input-field:focus {
+    outline: none;
+    border-color: #C96442;
+    box-shadow: 0 0 0 3px rgba(201, 100, 66, 0.12);
+  }
+}
